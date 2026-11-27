@@ -54,7 +54,7 @@ Setting up itex2MML
 
 Fetch the [source code for itex2MML](https://golem.ph.utexas.edu/~distler/blog/itex2MML.html) (version at least 1.6.0) somewhere temporary.
 Compile it by running `make` in its subdirectory `itex-src`.
-Make sure the environment variable RUN_COMMAND_FOR_LATEX_COMPILER in `config/environment_variables_static.rb` points to this the generated executable, for example by copying it to the default location `script/itex2MML`.
+Make sure the environment variable RUN_COMMAND_FOR_LATEX_COMPILER in `config/environment_variables_static.rb` points to the generated executable, for example by copying it to the default location `script/itex2MML`.
 
 Creating directories
 --------------------
